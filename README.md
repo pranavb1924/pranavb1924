@@ -10,7 +10,7 @@
 * You can contact me at [pranav.northeastern@gmail.com](mailto:pranav.northeastern@gmail.com)
 * I'm pursuing my Master's in Information Systems at Northeastern University (graduating December 2026)
 * I'm a Graduate Teaching Assistant for Systems Design in the Age of AI
-* I have 4+ years of experience building backend systems in healthcare and payments
+* I have 3+ years of experience building backend systems in healthcare and payments
 * Currently building **ReconStream**, a real-time trade reconciliation pipeline on Kafka Streams
 * I'm open to full-time backend roles starting January 2027
 
